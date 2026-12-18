@@ -1,5 +1,7 @@
+import { Link } from "react-router-dom";
 import logo from "../../assets/doli.png";
 import { brand } from "../../config/brand";
+import { routes } from "../../config/router";
 
 interface BrandMarkProps {
   compact?: boolean;
@@ -7,10 +9,10 @@ interface BrandMarkProps {
 
 export default function BrandMark({ compact = false }: BrandMarkProps) {
   return (
-    <a
+    <Link
       aria-label={`${brand.name} home`}
       className="inline-flex items-center gap-2.5"
-      href="#home"
+      to={`${routes.home}#home`}
     >
       <img
         alt=""
@@ -21,6 +23,6 @@ export default function BrandMark({ compact = false }: BrandMarkProps) {
         src={brand.logoImageUrl || logo}
         width={compact ? 97 : 118}
       />
-    </a>
+    </Link>
   );
 }

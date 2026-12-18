@@ -1,12 +1,15 @@
+import { Link } from "react-router-dom";
 import { brand } from "../../config/brand";
+import { routes } from "../../config/router";
 import BrandMark from "./BrandMark";
 import Container from "./Container";
 
 const footerLinks = [
-  { href: "#how-it-works", label: "How it works" },
-  { href: "#why-platform", label: `Why ${brand.name}` },
-  { href: "#faqs", label: "Help & FAQs" },
-  { href: "#downloads", label: "Download apps" },
+  { to: `${routes.home}#how-it-works`, label: "How it works" },
+  { to: `${routes.home}#why-platform`, label: `Why ${brand.name}` },
+  { to: `${routes.home}#faqs`, label: "Help & FAQs" },
+  { to: `${routes.home}#contact`, label: "Contact" },
+  { to: `${routes.home}#downloads`, label: "Download apps" },
 ];
 
 export default function Footer() {
@@ -20,27 +23,37 @@ export default function Footer() {
           </p>
         </div>
         <div className="flex flex-wrap gap-x-7 gap-y-3 text-xs font-semibold text-ink-soft max-[720px]:gap-x-5">
-          {footerLinks.map(({ href, label }) => (
-            <a
+          {footerLinks.map(({ to, label }) => (
+            <Link
               className="transition-colors hover:text-brand-primary"
-              href={href}
-              key={href}
+              key={to}
+              to={to}
             >
               {label}
-            </a>
+            </Link>
           ))}
         </div>
         <span className="not-italic text-sm text-muted max-[1000px]:hidden">
           Made for the way you move.
         </span>
       </Container>
-      <Container className="flex justify-between gap-4 pt-4 text-[0.7rem] text-muted">
+      <Container className="flex flex-wrap items-center justify-between gap-4 pt-4 text-[0.7rem] text-muted">
         <span className="flex items-center">
           © {new Date().getFullYear()} {brand.legalName}
         </span>
-        <span className="flex gap-5">
-          <a className="hover:text-brand-primary" href="#home">Privacy</a>
-          <a className="hover:text-brand-primary" href="#home">Terms</a>
+        <span className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <a
+            className="hover:text-brand-primary"
+            href={`mailto:${brand.contactEmail}`}
+          >
+            {brand.contactEmail}
+          </a>
+          <Link className="hover:text-brand-primary" to={routes.privacy}>
+            Privacy
+          </Link>
+          <Link className="hover:text-brand-primary" to={routes.terms}>
+            Terms
+          </Link>
         </span>
       </Container>
     </footer>

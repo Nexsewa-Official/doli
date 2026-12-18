@@ -1,6 +1,8 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
 import { brand } from "../../config/brand";
+import { routes } from "../../config/router";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -13,9 +15,10 @@ import BrandMark from "./BrandMark";
 import Container from "./Container";
 
 const navigationLinks = [
-  { href: "#how-it-works", label: "How it works" },
-  { href: "#why-platform", label: `Why ${brand.name}` },
-  { href: "#faqs", label: "FAQs" },
+  { to: `${routes.home}#how-it-works`, label: "How it works" },
+  { to: `${routes.home}#why-platform`, label: `Why ${brand.name}` },
+  { to: `${routes.home}#faqs`, label: "FAQs" },
+  { to: `${routes.home}#contact`, label: "Contact" },
 ];
 
 function PassengerStoreItem({
@@ -72,15 +75,15 @@ export default function Header() {
             menuOpen ? "max-[720px]:flex" : "max-[720px]:hidden"
           }`}
         >
-          {navigationLinks.map(({ href, label }) => (
-            <a
+          {navigationLinks.map(({ to, label }) => (
+            <Link
               className="transition-colors hover:text-brand-primary max-[720px]:border-b max-[720px]:border-line max-[720px]:py-3.5"
-              href={href}
-              key={href}
+              key={to}
               onClick={closeMenu}
+              to={to}
             >
               {label}
-            </a>
+            </Link>
           ))}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>

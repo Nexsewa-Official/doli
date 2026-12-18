@@ -6,14 +6,19 @@ different rideshare brands.
 ## Customize the brand
 
 1. Update `src/config/brand.ts` with the platform name, logo image path,
-   tagline, contact email, and Passenger/Partner store URLs.
+   tagline, contact email, and Passenger/Partner store URLs. The contact email
+   is also shown in the Contact section on the landing page.
    Put logo files in `public/` and use a root-relative path such as
    `/brand-logo.svg` for `logoImageUrl`.
-2. Update the color variables in `src/global.css` to change the palette.
+2. Update the raw legal documents in `public/terms.txt` and
+   `public/privacy-policy.txt`. BrowserRouter routes `/terms` and `/privacy`
+   open them as in-site pages, while the plain-text files remain reusable in
+   other places. `dist/404.html` is generated from `index.html` so direct URL
+   access keeps working on GitHub Pages.
+3. Update the color variables in `src/global.css` to change the palette.
    Components use Tailwind utility classes and reference those variables for
    color; layout and typography stay in the components.
-3. Replace the sample image and `example` email with approved brand assets and
-   contact details before publishing. Until app store URLs are set, the
+4. Replace the sample image with approved brand assets before publishing. Until app store URLs are set, the
    download options stay visible as “Coming soon” and are not clickable.
 
 The landing page is composed from focused components in

@@ -1,5 +1,7 @@
+import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { brand } from "../../config/brand";
+import { routes } from "../../config/router";
 import Container from "./Container";
 
 export default function FinalCta() {
@@ -23,12 +25,12 @@ export default function FinalCta() {
             operating with {brand.name}.
           </p>
         </div>
-        <a
+        <Link
           className="relative z-10 inline-flex min-h-[52px] shrink-0 items-center justify-center gap-2.5 rounded-full bg-brand-primary px-5 py-3.5 text-sm font-bold text-white transition hover:-translate-y-px hover:bg-brand-primary-hover focus-visible:outline-2 focus-visible:outline-brand-accent-strong"
-          href="#passenger-app"
+          to={`${routes.home}#passenger-app`}
         >
           Find your ride <ArrowRight aria-hidden="true" size={18} />
-        </a>
+        </Link>
       </Container>
     </section>
   );

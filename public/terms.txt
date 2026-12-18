@@ -1,0 +1,305 @@
+DOLI - TERMS OF SERVICE
+
+Effective Date: 01/01/2027
+Last Updated: 01/01/2027
+
+These Terms of Service ("Terms") govern your access to and use of the DOLI website, mobile applications, and related products and services (collectively, the "Service").
+
+The Service is operated by DOLI ("Doli", "we", "our", or "us").
+
+By accessing, registering for, or using the Service, you acknowledge that you have read, understood, and agreed to be bound by these Terms. If you do not agree with these Terms, you must not access or use the Service.
+
+1. THE SERVICE
+
+DOLI is a technology-based platform designed to connect individuals seeking transportation services ("Passengers") with independent drivers and transportation partners ("Drivers").
+
+The Service may include a website, passenger applications, driver and partner applications, booking functionality, payment processing, location services, communication features, and customer support tools.
+
+DOLI operates as a technology platform that facilitates connections between Passengers and independent Drivers. Unless expressly stated otherwise, DOLI does not own or operate the vehicles used to provide transportation services and does not directly provide transportation services as a carrier.
+
+Drivers and transportation partners operate independently and are responsible for providing transportation services in accordance with applicable laws, regulations, and these Terms.
+
+We reserve the right to modify, suspend, restrict, or discontinue any part of the Service at any time, subject to applicable law.
+
+2. ELIGIBILITY
+
+To access and use the Service, you must:
+
+a. Be at least eighteen (18) years of age;
+b. Have the legal capacity to enter into a binding agreement;
+c. Provide accurate, complete, and current information during registration;
+d. Comply with all applicable laws and regulations; and
+e. Use the Service only for its intended and lawful purposes.
+
+By registering for or using the Service, you represent that you meet these eligibility requirements.
+
+3. USER ACCOUNTS AND SECURITY
+
+Certain features of the Service require you to create and maintain an account.
+
+You agree to provide accurate and complete information when creating an account and to update your information whenever necessary.
+
+You are responsible for maintaining the confidentiality of your login credentials, preventing unauthorised access to your account, and activities conducted through your account, to the extent permitted by applicable law.
+
+You must not share, transfer, sell, or otherwise provide access to your account to another person without our prior authorisation.
+
+If you suspect that your account has been compromised or accessed without your permission, you must notify us immediately at info@doliride.com.
+
+We reserve the right to suspend or restrict accounts where we identify suspected fraud, unauthorised access, security risks, or violations of these Terms.
+
+4. RIDE BOOKINGS AND TRANSPORTATION SERVICES
+
+4.1 Requesting a Ride
+
+Passengers may use the Service to request transportation by submitting relevant booking information, including pickup locations, destinations, and other details required by the application.
+
+Submitting a ride request does not guarantee that a Driver will be available or accept the request.
+
+A booking will be considered confirmed when the application indicates that the request has been accepted or confirmed.
+
+4.2 Booking Details
+
+Before commencing a trip, Passengers should review the booking information displayed in the application, including:
+
+- Pickup and destination locations;
+- Applicable fare or estimated fare;
+- Driver identification and profile information;
+- Vehicle details; and
+- Other relevant trip information.
+
+Passengers must verify the Driver and vehicle details before entering the vehicle.
+
+If the Driver or vehicle does not match the information displayed in the application, or if a Passenger has reasonable safety concerns, the Passenger should not proceed with the trip and should contact DOLI support.
+
+4.3 Fares and Pricing
+
+The fare for a ride may depend on various factors, including distance, estimated or actual travel time, demand, applicable tolls, service fees, and other pricing factors disclosed through the application.
+
+The applicable fare or fare estimate will be displayed before the Passenger confirms the booking, where supported by the Service.
+
+Any additional charges must be disclosed in accordance with applicable law and the pricing information presented through the application.
+
+4.4 Passenger Responsibilities
+
+Passengers agree to:
+
+- Provide accurate pickup and destination information;
+- Be available at the agreed pickup location;
+- Treat Drivers respectfully and professionally;
+- Avoid damaging or misusing vehicles;
+- Follow reasonable safety instructions; and
+- Refrain from unlawful, abusive, threatening, or dangerous conduct.
+
+Passengers may be held responsible for damage or additional costs resulting from their intentional or negligent conduct, subject to applicable law.
+
+5. CANCELLATIONS, REFUNDS, AND PAYMENT
+
+5.1 Ride Cancellations
+
+Passengers may cancel a ride in accordance with the cancellation functionality available through the application.
+
+Cancellation conditions, applicable fees, and time limits may vary depending on the service area, booking status, and stage of the trip.
+
+Where a cancellation fee applies, the relevant fee and applicable conditions will be communicated through the application before the Passenger confirms the booking, where required by applicable law.
+
+5.2 Refunds
+
+Refund eligibility depends on the circumstances of the cancellation, payment status, service delivery, and applicable refund policies.
+
+Approved refunds will generally be processed through the original payment method or another available method supported by DOLI.
+
+Processing times may depend on the relevant payment provider or financial institution.
+
+5.3 Payments
+
+Where payment functionality is available, Passengers agree to pay all applicable fares, fees, and other charges associated with their bookings.
+
+Payments may be processed through third-party payment service providers.
+
+Users must provide valid payment information and are responsible for ensuring that their selected payment method is authorised for use.
+
+DOLI reserves the right to investigate disputed transactions, suspected fraudulent payments, and other payment-related irregularities.
+
+6. DRIVER AND TRANSPORTATION PARTNER OBLIGATIONS
+
+Drivers and transportation partners using the Service must comply with the requirements applicable to their location and the services they provide.
+
+Drivers and partners are responsible for:
+
+a. Holding valid driving licences, vehicle registration documents, permits, insurance, and other legally required authorisations;
+b. Maintaining vehicles in safe and roadworthy condition;
+c. Complying with applicable traffic, transportation, and safety regulations;
+d. Providing accurate personal, vehicle, and eligibility information;
+e. Accepting and completing bookings responsibly and professionally;
+f. Treating Passengers with respect and without discrimination;
+g. Protecting Passenger information and using it only for legitimate trip-related purposes; and
+h. Immediately reporting relevant safety incidents, accidents, or other serious issues.
+
+Drivers must not provide false information, manipulate bookings, misuse Passenger information, or engage in fraudulent or unsafe activities.
+
+DOLI may request documentation or verification from Drivers and transportation partners to assess their eligibility to use partner features.
+
+We reserve the right to suspend or remove a Driver or partner from the Service if they fail to meet applicable requirements or violate these Terms.
+
+7. ACCEPTABLE USE AND PROHIBITED ACTIVITIES
+
+You agree to use the Service responsibly, lawfully, and in accordance with these Terms.
+
+You must not:
+
+a. Use the Service for unlawful, fraudulent, deceptive, or harmful purposes;
+b. Provide false, misleading, or inaccurate information;
+c. Interfere with the operation, availability, or security of the Service;
+d. Attempt to gain unauthorised access to accounts, systems, servers, or data;
+e. Harass, threaten, intimidate, abuse, or discriminate against other users;
+f. Engage in conduct that endangers Passengers, Drivers, or other individuals;
+g. Copy, modify, distribute, reverse engineer, or attempt to extract the source code of the Service, except where expressly permitted by applicable law;
+h. Use bots, scripts, scraping tools, or other automated methods to access or interact with the Service without our prior written permission;
+i. Manipulate bookings, fares, ratings, reviews, or payment processes;
+j. Use another person's account or permit another person to use your account without authorisation; or
+k. Violate any applicable law, regulation, or third-party right.
+
+We reserve the right to investigate suspected violations and take appropriate action, including warnings, account restrictions, suspension, termination, or referral to relevant authorities where appropriate.
+
+8. THIRD-PARTY SERVICES AND LINKS
+
+The Service may integrate with or provide links to third-party websites, applications, platforms, and services, including payment processors, mapping providers, communication platforms, and application distribution services.
+
+Such third-party services are operated independently and may be subject to their own terms of service and privacy policies.
+
+DOLI does not control third-party services and is not responsible for their availability, content, policies, or practices, except to the extent required by applicable law.
+
+Your use of third-party services is subject to the terms and conditions imposed by the relevant third-party provider.
+
+9. INTELLECTUAL PROPERTY RIGHTS
+
+All intellectual property rights associated with the Service, including its software, source code, design, graphics, logos, trademarks, text, interfaces, and other materials, are owned by or licensed to DOLI.
+
+Nothing in these Terms grants you ownership of or unrestricted rights to use DOLI's intellectual property.
+
+Subject to your compliance with these Terms, DOLI grants you a limited, non-exclusive, non-transferable, revocable licence to access and use the Service for its intended purposes.
+
+You retain ownership of content and information that you submit through the Service, to the extent that you own such rights.
+
+By submitting content through the Service, you grant DOLI a limited, non-exclusive licence to host, store, reproduce, process, and use that content only as reasonably necessary to operate, maintain, provide, and support the Service, in accordance with our Privacy Policy and applicable law.
+
+10. PRIVACY AND PERSONAL INFORMATION
+
+Your use of the Service is also governed by our Privacy Policy, which explains how DOLI collects, uses, stores, and shares personal information.
+
+Your personal information will be processed in accordance with our Privacy Policy and applicable data protection laws.
+
+Our Privacy Policy is available at:
+
+https://doliride.com/privacy-policy.txt
+
+11. SERVICE AVAILABILITY AND DISCLAIMERS
+
+DOLI aims to provide a reliable and accessible platform. However, we do not guarantee that the Service will always be available, uninterrupted, secure, error-free, or compatible with every device or operating environment.
+
+The Service is provided on an "as is" and "as available" basis, to the fullest extent permitted by applicable law.
+
+We do not guarantee:
+
+- Continuous availability of Drivers or transportation partners;
+- Acceptance or completion of every ride request;
+- Accuracy of all information, estimates, maps, or location data;
+- Uninterrupted access to the website or applications; or
+- That the Service will meet every user's specific requirements.
+
+Information displayed through the Service may change due to availability, technical limitations, third-party integrations, or operational circumstances.
+
+Nothing in this section excludes warranties or protections that cannot legally be excluded under applicable law.
+
+12. LIMITATION OF LIABILITY
+
+To the fullest extent permitted by applicable law, DOLI, its affiliates, directors, employees, and representatives shall not be liable for indirect, incidental, special, exemplary, punitive, or consequential losses arising out of or relating to the use of, or inability to use, the Service.
+
+This includes, where legally permissible, loss of profits, revenue, business opportunities, data, goodwill, or anticipated savings.
+
+DOLI shall not be responsible for the independent acts, omissions, conduct, or negligence of third-party Drivers or transportation partners, except to the extent that liability cannot be excluded under applicable law.
+
+Nothing in these Terms excludes or limits liability for:
+
+a. Death or personal injury resulting from negligence, where such liability cannot legally be excluded;
+b. Fraud or fraudulent misrepresentation;
+c. Wilful misconduct; or
+d. Any other liability that cannot be excluded or limited under applicable law.
+
+Your statutory rights, where applicable, remain unaffected.
+
+13. SUSPENSION AND TERMINATION
+
+DOLI may suspend, restrict, or terminate your access to the Service where:
+
+a. You violate these Terms;
+b. You provide false, misleading, or fraudulent information;
+c. Your activities create a safety, security, or legal risk;
+d. Your account is suspected of unauthorised use or fraudulent activity; or
+e. We are required to do so by applicable law or a competent authority.
+
+Where reasonably practicable and legally permitted, we will provide notice of suspension or termination.
+
+You may stop using the Service at any time and may request account deletion through the available account functionality or by contacting info@doliride.com.
+
+Termination does not affect rights or obligations that arose before termination or provisions that are intended to survive termination.
+
+14. CHANGES TO THE SERVICE AND THESE TERMS
+
+We may modify, update, suspend, or discontinue features of the Service as necessary for operational, technical, business, or legal reasons.
+
+We may also revise these Terms from time to time to reflect changes in our Services, business practices, or applicable legal requirements.
+
+The updated version will be published on our website with a revised "Last Updated" date.
+
+Where a material change is made, we will take reasonable steps to notify affected users before the change becomes effective, where appropriate and as required by applicable law.
+
+Your continued use of the Service after the revised Terms become effective will constitute acceptance of the updated Terms, to the extent permitted by applicable law.
+
+The latest version of these Terms will be available at:
+
+https://doliride.com/terms.txt
+
+15. GOVERNING LAW AND DISPUTE RESOLUTION
+
+These Terms shall be governed by and interpreted in accordance with the laws of the jurisdiction in which DOLI is legally established, subject to any mandatory consumer protection or other applicable legal requirements.
+
+Any dispute arising out of or relating to these Terms or the use of the Service shall first be addressed through good-faith discussions between the parties.
+
+Where a dispute cannot be resolved amicably, it shall be referred to the competent courts or dispute resolution authorities having jurisdiction, subject to applicable law.
+
+Nothing in this section limits any mandatory rights or remedies available to consumers under applicable law.
+
+16. GENERAL PROVISIONS
+
+16.1 Entire Agreement
+
+These Terms, together with our Privacy Policy and any additional policies applicable to specific Services, constitute the agreement between you and DOLI concerning your use of the Service.
+
+16.2 Severability
+
+If any provision of these Terms is found to be invalid, unlawful, or unenforceable, the remaining provisions shall continue in full force and effect to the extent permitted by law.
+
+16.3 No Waiver
+
+Failure or delay by DOLI in exercising any right or remedy under these Terms shall not constitute a waiver of that right or remedy.
+
+16.4 Assignment
+
+You may not transfer or assign your rights or obligations under these Terms without our prior written consent. DOLI may transfer or assign its rights and obligations in connection with a business restructuring, merger, acquisition, or transfer of assets, subject to applicable law.
+
+16.5 Language
+
+These Terms may be translated into other languages for convenience. In the event of any inconsistency, the legally designated governing version shall prevail, subject to applicable law.
+
+17. CONTACT INFORMATION
+
+If you have questions, concerns, complaints, or requests regarding these Terms or the use of the Service, please contact us:
+
+DOLI
+
+Email: info@doliride.com
+Website: https://doliride.com
+
+We will make reasonable efforts to respond to inquiries within a reasonable period.
+

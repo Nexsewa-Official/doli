@@ -1,6 +1,8 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
 import App from "./App";
+import { getRouterBasename } from "./config/router";
 import { brand } from "./config/brand";
 import "./global.css";
 
@@ -11,6 +13,8 @@ document
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <App />
+    <BrowserRouter basename={getRouterBasename()}>
+      <App />
+    </BrowserRouter>
   </React.StrictMode>,
 );

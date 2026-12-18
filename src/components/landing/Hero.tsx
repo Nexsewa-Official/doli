@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {
   ArrowDown,
   ArrowRight,
@@ -7,6 +8,7 @@ import {
   Smartphone,
 } from "lucide-react";
 import { brand } from "../../config/brand";
+import { routes } from "../../config/router";
 import Container from "./Container";
 
 export default function Hero() {
@@ -32,22 +34,22 @@ export default function Hero() {
             the Passenger or Partner app to get started with {brand.name}.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-6 max-[720px]:mt-6 max-[380px]:items-start max-[380px]:flex-col">
-            <a
+            <Link
               className="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-full bg-brand-primary px-5 py-3.5 text-sm font-bold text-white transition hover:-translate-y-px hover:bg-brand-primary-hover focus-visible:outline-2 focus-visible:outline-brand-accent-strong"
-              href="#passenger-app"
+              to={`${routes.home}#passenger-app`}
             >
               Get a ride <ArrowRight aria-hidden="true" size={18} />
-            </a>
-            <a
+            </Link>
+            <Link
               className="inline-flex items-center gap-2 text-sm font-bold text-brand-primary"
-              href="#how-it-works"
+              to={`${routes.home}#how-it-works`}
             >
               How it works <ArrowDown aria-hidden="true" size={15} />
-            </a>
+            </Link>
           </div>
-          <a
+          <Link
             className="mt-8 inline-flex max-w-full items-center gap-3 rounded-2xl border border-line bg-white px-4 py-3 transition hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-brand-accent-strong"
-            href="#downloads"
+            to={`${routes.home}#downloads`}
           >
             <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand-primary-soft text-brand-primary">
               <Smartphone aria-hidden="true" size={19} />
@@ -65,7 +67,7 @@ export default function Hero() {
               className="ml-1 shrink-0 text-brand-primary"
               size={17}
             />
-          </a>
+          </Link>
         </div>
         <div className="relative min-w-0 max-[720px]:mx-auto max-[720px]:w-full">
           <div className="relative min-h-[440px] max-[1000px]:min-h-[400px] max-[720px]:min-h-[min(105vw,400px)]">
