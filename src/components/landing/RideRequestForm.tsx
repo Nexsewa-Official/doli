@@ -44,17 +44,17 @@ export default function RideRequestForm({
     >
       <div className="grid grid-cols-2 items-center gap-5 max-[720px]:grid-cols-1 max-[720px]:gap-4 max-[720px]:py-1">
         <label className="relative flex min-w-0 items-center gap-2.5">
-          <span className="grid size-[26px] shrink-0 place-items-center text-[var(--brand-primary)]">
+          <span className="grid size-[26px] shrink-0 place-items-center text-brand-primary">
             <MapPin aria-hidden="true" size={17} />
           </span>
           <span className="grid min-w-0 gap-1">
-            <span className="text-[0.65rem] font-bold uppercase tracking-wider text-[var(--muted)]">
+            <span className="text-[0.65rem] font-bold uppercase tracking-wider text-muted">
               Pickup
             </span>
             <input
               aria-label="Pickup location"
               name="pickup"
-              className="w-full min-w-0 border-0 bg-transparent p-0 text-xs font-semibold text-[var(--ink)] placeholder:text-[var(--ink-soft)] focus-visible:outline-none"
+              className="w-full min-w-0 border-0 bg-transparent p-0 text-xs font-semibold text-ink placeholder:text-ink-soft focus-visible:outline-none"
               onChange={() => {
                 setSubmitted(false);
                 setSubmissionError("");
@@ -65,17 +65,17 @@ export default function RideRequestForm({
           </span>
         </label>
         <label className="flex min-w-0 items-center gap-2.5">
-          <span className="grid size-[26px] shrink-0 place-items-center text-[var(--muted)]">
+          <span className="grid size-[26px] shrink-0 place-items-center text-muted">
             <MapPin aria-hidden="true" size={17} />
           </span>
           <span className="grid min-w-0 gap-1">
-            <span className="text-[0.65rem] font-bold uppercase tracking-wider text-[var(--muted)]">
+            <span className="text-[0.65rem] font-bold uppercase tracking-wider text-muted">
               Drop-off
             </span>
             <input
               aria-label="Drop-off location"
               name="destination"
-              className="w-full min-w-0 border-0 bg-transparent p-0 text-xs font-semibold text-[var(--ink)] placeholder:text-[var(--ink-soft)] focus-visible:outline-none"
+              className="w-full min-w-0 border-0 bg-transparent p-0 text-xs font-semibold text-ink placeholder:text-ink-soft focus-visible:outline-none"
               onChange={() => {
                 setSubmitted(false);
                 setSubmissionError("");
@@ -87,7 +87,7 @@ export default function RideRequestForm({
         </label>
       </div>
       <button
-        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[var(--brand-primary)] px-5 text-sm font-bold text-[var(--white)] transition hover:-translate-y-px hover:bg-[var(--brand-primary-hover)] focus-visible:outline-2 focus-visible:outline-[var(--brand-accent-strong)] max-[720px]:w-full"
+        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-brand-primary px-5 text-sm font-bold text-white transition hover:-translate-y-px hover:bg-brand-primary-hover focus-visible:outline-2 focus-visible:outline-brand-accent-strong max-[720px]:w-full"
         type="submit"
       >
         Find my ride <ArrowRight aria-hidden="true" size={18} />
@@ -95,7 +95,7 @@ export default function RideRequestForm({
       {submitted && (
         <p
           aria-live="polite"
-          className="absolute right-0 top-full mt-2 flex items-center gap-1 text-xs font-semibold text-[var(--brand-primary)] max-[720px]:static"
+          className="absolute right-0 top-full mt-2 flex items-center gap-1 text-xs font-semibold text-brand-primary max-[720px]:static"
         >
           <Check aria-hidden="true" size={16} />
           {successMessage}
@@ -104,7 +104,7 @@ export default function RideRequestForm({
       {submissionError && (
         <p
           aria-live="assertive"
-          className="absolute right-0 top-full mt-2 text-xs font-semibold text-[var(--ink-soft)] max-[720px]:static"
+          className="absolute right-0 top-full mt-2 text-xs font-semibold text-ink-soft max-[720px]:static"
         >
           {submissionError}
         </p>

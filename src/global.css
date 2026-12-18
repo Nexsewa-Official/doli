@@ -1,22 +1,29 @@
 @import "tailwindcss";
 
-:root {
-  --paper: #f6f7f3;
-  --paper-deep: #ecefe8;
-  --white: #ffffff;
-  --ink: #1d2925;
-  --ink-soft: #44524c;
-  --muted: #78827b;
-  --line: #e3e7df;
-  --brand-primary: #016F36;
-  --brand-primary-hover: #193b30;
-  --brand-primary-soft: #dfece4;
-  --brand-accent: #d5ef9e;
-  --brand-accent-strong: #b6d77b;
-  --sand: #efe7d9;
-  --peach: #f1d9c8;
-  --lavender: #e8e4f0;
-  --paper-glass: rgba(246, 247, 243, 0.88);
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --color-paper: #f6f7f3;
+  --color-paper-deep: #ecefe8;
+  --color-white: #ffffff;
+  --color-ink: #1d2925;
+  --color-ink-soft: #44524c;
+  --color-muted: #78827b;
+  --color-line: #e3e7df;
+  --color-brand-primary: #016F36;
+  --color-brand-primary-hover: #193b30;
+  --color-brand-primary-soft: #dfece4;
+  --color-brand-accent: #d5ef9e;
+  --color-brand-accent-strong: #b6d77b;
+  --color-sand: #efe7d9;
+  --color-peach: #f1d9c8;
+  --color-lavender: #e8e4f0;
+  --color-paper-glass: rgba(246, 247, 243, 0.88);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
 }
 
 section[id] {
@@ -26,19 +33,19 @@ section[id] {
 .hero-panel {
   background: linear-gradient(
     145deg,
-    var(--white) 0%,
-    var(--brand-primary-soft) 48%,
-    var(--brand-accent) 100%
+    var(--color-white) 0%,
+    var(--color-brand-primary-soft) 48%,
+    var(--color-brand-accent) 100%
   );
 }
 
 .hero-map {
   background-image: linear-gradient(
       to right,
-      var(--brand-primary-soft) 1px,
+      var(--color-brand-primary-soft) 1px,
       transparent 1px
     ),
-    linear-gradient(to bottom, var(--brand-primary-soft) 1px, transparent 1px);
+    linear-gradient(to bottom, var(--color-brand-primary-soft) 1px, transparent 1px);
   background-size: 30px 30px;
   -webkit-mask-image: radial-gradient(ellipse at center, #000 18%, transparent 74%);
   mask-image: radial-gradient(ellipse at center, #000 18%, transparent 74%);

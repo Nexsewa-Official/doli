@@ -45,22 +45,22 @@ export default function FaqSection() {
     <section className="py-20 max-[720px]:py-14" id="faqs">
       <Container className="grid grid-cols-[0.75fr_1.25fr] gap-24 max-[1000px]:gap-14 max-[720px]:grid-cols-1 max-[720px]:gap-8">
         <div>
-          <span className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--brand-primary)]">
+          <span className="text-xs font-bold uppercase tracking-[0.12em] text-brand-primary">
             Support and information
           </span>
-          <h2 className="my-4 font-[Poppins] text-[clamp(2.3rem,3.6vw,3.3rem)] font-semibold leading-[1.12] tracking-[-0.04em] max-[720px]:text-[clamp(2.45rem,10vw,3.4rem)]">
+          <h2 className="my-4 text-[clamp(2.3rem,3.6vw,3.3rem)] font-semibold leading-[1.12] tracking-[-0.04em] max-[720px]:text-[clamp(2.45rem,10vw,3.4rem)]">
             Frequently asked{" "}
-            <span className="font-[Poppins] font-semibold not-italic text-[var(--brand-primary)]">
+            <span className="font-semibold not-italic text-brand-primary">
               questions.
             </span>
           </h2>
-          <p className="mb-5 mt-4 max-w-[340px] text-[0.95rem] leading-7 text-[var(--muted)]">
+          <p className="mb-5 mt-4 max-w-[340px] text-[0.95rem] leading-7 text-muted">
             Find practical information about booking, availability, safety, and
             becoming a Doli Partner.
           </p>
         </div>
         <Accordion
-          className="border-t border-[var(--line)]"
+          className="border-t border-line"
           collapsible
           type="single"
         >

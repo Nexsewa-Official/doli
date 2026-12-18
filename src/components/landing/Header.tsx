@@ -31,7 +31,7 @@ function PassengerStoreItem({
     return (
       <DropdownMenuItem disabled>
         <span>{platform}</span>
-        <span className="ml-auto text-xs text-[var(--muted)]">Coming soon</span>
+        <span className="ml-auto text-xs text-muted">Coming soon</span>
       </DropdownMenuItem>
     );
   }
@@ -54,13 +54,13 @@ export default function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[var(--line)] bg-[var(--paper-glass)] shadow-[0_8px_24px_-20px_rgba(29,41,37,0.45)] backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-line bg-paper-glass shadow-[0_8px_24px_-20px_rgba(29,41,37,0.45)] backdrop-blur-xl">
       <Container className="flex min-h-[84px] items-center justify-between max-[720px]:min-h-[70px]">
         <BrandMark />
         <button
           aria-expanded={menuOpen}
           aria-label={menuOpen ? "Close navigation" : "Open navigation"}
-          className="hidden size-[42px] items-center justify-center rounded-full border border-[var(--line)] bg-transparent focus-visible:outline-2 focus-visible:outline-[var(--brand-accent-strong)] max-[720px]:flex"
+          className="hidden size-[42px] items-center justify-center rounded-full border border-line bg-transparent focus-visible:outline-2 focus-visible:outline-brand-accent-strong max-[720px]:flex"
           onClick={() => setMenuOpen((open) => !open)}
           type="button"
         >
@@ -68,13 +68,13 @@ export default function Header() {
         </button>
         <nav
           aria-label="Main navigation"
-          className={`items-center gap-[2.45rem] text-sm font-semibold text-[var(--ink-soft)] max-[720px]:absolute max-[720px]:left-0 max-[720px]:right-0 max-[720px]:top-full max-[720px]:z-10 max-[720px]:flex-col max-[720px]:gap-0 max-[720px]:border-b max-[720px]:border-[var(--line)] max-[720px]:bg-[var(--paper)] max-[720px]:px-[1.1rem] max-[720px]:pb-[1.1rem] max-[720px]:shadow-xl min-[721px]:flex ${
+          className={`items-center gap-[2.45rem] text-sm font-semibold text-ink-soft max-[720px]:absolute max-[720px]:left-0 max-[720px]:right-0 max-[720px]:top-full max-[720px]:z-10 max-[720px]:flex-col max-[720px]:gap-0 max-[720px]:border-b max-[720px]:border-line max-[720px]:bg-paper max-[720px]:px-[1.1rem] max-[720px]:pb-[1.1rem] max-[720px]:shadow-xl min-[721px]:flex ${
             menuOpen ? "max-[720px]:flex" : "max-[720px]:hidden"
           }`}
         >
           {navigationLinks.map(({ href, label }) => (
             <a
-              className="transition-colors hover:text-[var(--brand-primary)] max-[720px]:border-b max-[720px]:border-[var(--line)] max-[720px]:py-3.5"
+              className="transition-colors hover:text-brand-primary max-[720px]:border-b max-[720px]:border-line max-[720px]:py-3.5"
               href={href}
               key={href}
               onClick={closeMenu}
@@ -85,7 +85,7 @@ export default function Header() {
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <button
-                className="group inline-flex min-h-[43px] items-center gap-2 rounded-full bg-[var(--brand-primary)] px-[1.15rem] py-[0.7rem] text-sm font-bold text-[var(--white)] transition hover:-translate-y-px hover:bg-[var(--brand-primary-hover)] focus-visible:outline-2 focus-visible:outline-[var(--brand-accent-strong)] max-[720px]:mt-3.5 max-[720px]:w-full max-[720px]:justify-center"
+                className="group inline-flex min-h-[43px] items-center gap-2 rounded-full bg-brand-primary px-[1.15rem] py-[0.7rem] text-sm font-bold text-white transition hover:-translate-y-px hover:bg-brand-primary-hover focus-visible:outline-2 focus-visible:outline-brand-accent-strong max-[720px]:mt-3.5 max-[720px]:w-full max-[720px]:justify-center"
                 type="button"
               >
                 Get a ride

@@ -15,7 +15,7 @@ export const DropdownMenuContent = forwardRef<
     <DropdownMenuPrimitive.Content
       ref={ref}
       align="end"
-      className={`z-50 min-w-52 overflow-hidden rounded-xl border border-[var(--line)] bg-[var(--white)] p-1.5 text-[var(--ink)] shadow-xl ${className}`.trim()}
+      className={`z-50 min-w-52 overflow-hidden rounded-xl border border-line bg-white p-1.5 text-ink shadow-xl ${className}`.trim()}
       sideOffset={sideOffset}
       {...props}
     />
@@ -29,7 +29,7 @@ export const DropdownMenuLabel = forwardRef<
 >(({ className = "", ...props }, ref) => (
   <DropdownMenuPrimitive.Label
     ref={ref}
-    className={`px-3 py-2 text-xs font-semibold text-[var(--muted)] ${className}`.trim()}
+    className={`px-3 py-2 text-xs font-semibold text-muted ${className}`.trim()}
     {...props}
   />
 ));
@@ -41,7 +41,7 @@ export const DropdownMenuItem = forwardRef<
 >(({ className = "", ...props }, ref) => (
   <DropdownMenuPrimitive.Item
     ref={ref}
-    className={`flex cursor-pointer select-none items-center gap-2 rounded-lg px-3 py-2.5 text-sm outline-none transition-colors focus:bg-[var(--brand-primary-soft)] focus:text-[var(--brand-primary)] data-[disabled]:pointer-events-none data-[disabled]:opacity-50 ${className}`.trim()}
+    className={`flex cursor-pointer select-none items-center gap-2 rounded-lg px-3 py-2.5 text-sm outline-none transition-colors focus:bg-brand-primary-soft focus:text-brand-primary data-[disabled]:pointer-events-none data-[disabled]:opacity-50 ${className}`.trim()}
     {...props}
   />
 ));
@@ -53,7 +53,7 @@ export const DropdownMenuSeparator = forwardRef<
 >(({ className = "", ...props }, ref) => (
   <DropdownMenuPrimitive.Separator
     ref={ref}
-    className={`-mx-1 my-1 h-px bg-[var(--line)] ${className}`.trim()}
+    className={`-mx-1 my-1 h-px bg-line ${className}`.trim()}
     {...props}
   />
 ));

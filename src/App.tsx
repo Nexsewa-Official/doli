@@ -9,7 +9,7 @@ import HowItWorks from "./components/landing/HowItWorks";
 
 export default function App() {
   return (
-    <div className="min-w-[320px] bg-[var(--paper)] font-['Poppins',sans-serif] text-[var(--ink)] antialiased">
+    <div className="min-w-[320px] bg-paper text-ink antialiased">
       <Header />
       <main>
         <Hero />

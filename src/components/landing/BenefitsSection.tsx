@@ -25,21 +25,21 @@ const benefits = [
 export default function BenefitsSection() {
   return (
     <section
-      className="bg-[var(--paper-deep)] py-12 max-[720px]:py-10"
+      className="bg-paper-deep py-12 max-[720px]:py-10"
       id="why-platform"
     >
       <Container>
         <div className="mb-7 max-w-[650px]">
-          <span className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--brand-primary)]">
+          <span className="text-xs font-bold uppercase tracking-[0.12em] text-brand-primary">
             Helpful trip-planning guidance
           </span>
-          <h2 className="my-3 font-[Poppins] text-[clamp(2.5rem,4.2vw,3.8rem)] font-semibold leading-[1.12] tracking-[-0.04em] max-[720px]:text-[clamp(2.45rem,10vw,3.4rem)]">
+          <h2 className="my-3 text-[clamp(2.5rem,4.2vw,3.8rem)] font-semibold leading-[1.12] tracking-[-0.04em] max-[720px]:text-[clamp(2.45rem,10vw,3.4rem)]">
             Prepare for a{" "}
-            <span className="font-[Poppins] font-semibold not-italic text-[var(--brand-primary)]">
+            <span className="font-semibold not-italic text-brand-primary">
               smoother pickup.
             </span>
           </h2>
-          <p className="mt-4 max-w-[560px] text-[0.95rem] leading-7 text-[var(--muted)]">
+          <p className="mt-4 max-w-[560px] text-[0.95rem] leading-7 text-muted">
             Confirming your pickup point and reviewing your trip details can
             help everyone meet at the right place.
           </p>
@@ -47,22 +47,22 @@ export default function BenefitsSection() {
         <div className="grid grid-cols-3 gap-3 max-[800px]:grid-cols-1">
           {benefits.map(({ icon: Icon, eyebrow, title, text }) => (
             <article
-              className="min-h-[210px] rounded-[17px] border border-[var(--line)] bg-[var(--white)] p-5 max-[800px]:min-h-0"
+              className="min-h-[210px] rounded-[17px] border border-line bg-white p-5 max-[800px]:min-h-0"
               key={title}
             >
               <div className="mb-4 flex items-center justify-between">
-                <span className="text-[0.65rem] font-bold tracking-[0.12em] text-[var(--muted)]">
+                <span className="text-[0.65rem] font-bold tracking-[0.12em] text-muted">
                   {eyebrow}
                 </span>
-                <span className="grid size-10 place-items-center rounded-[13px] bg-[var(--brand-primary-soft)] text-[var(--brand-primary)]">
+                <span className="grid size-10 place-items-center rounded-[13px] bg-brand-primary-soft text-brand-primary">
                   <Icon aria-hidden="true" size={19} />
                 </span>
               </div>
               <div>
-                <h3 className="mb-2 font-[Poppins] text-lg font-semibold tracking-[-0.025em]">
+                <h3 className="mb-2 text-lg font-semibold tracking-[-0.025em]">
                   {title}
                 </h3>
-                <p className="m-0 text-sm leading-6 text-[var(--muted)]">
+                <p className="m-0 text-sm leading-6 text-muted">
                   {text}
                 </p>
               </div>

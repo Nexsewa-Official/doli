@@ -13,24 +13,24 @@ export default function DownloadsSection() {
   return (
     <section
       aria-labelledby="downloads-title"
-      className="bg-[var(--paper-deep)] py-20 max-[720px]:py-14"
+      className="bg-paper-deep py-20 max-[720px]:py-14"
       id="downloads"
     >
       <Container>
         <div className="mx-auto mb-10 max-w-[620px] text-center max-[720px]:text-left">
-          <span className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--brand-primary)]">
+          <span className="text-xs font-bold uppercase tracking-[0.12em] text-brand-primary">
             Passenger and Partner apps
           </span>
           <h2
-            className="my-4 font-[Poppins] text-[clamp(2.4rem,4vw,3.6rem)] font-semibold leading-[1.12] tracking-[-0.04em] max-[720px]:text-[clamp(2.45rem,10vw,3.4rem)]"
+            className="my-4 text-[clamp(2.4rem,4vw,3.6rem)] font-semibold leading-[1.12] tracking-[-0.04em] max-[720px]:text-[clamp(2.45rem,10vw,3.4rem)]"
             id="downloads-title"
           >
             Choose the app for{" "}
-            <span className="font-[Poppins] font-semibold not-italic text-[var(--brand-primary)]">
+            <span className="font-semibold not-italic text-brand-primary">
               your role.
             </span>
           </h2>
-          <p className="m-0 text-[0.95rem] leading-7 text-[var(--muted)]">
+          <p className="m-0 text-[0.95rem] leading-7 text-muted">
             Booking a trip? Choose Passenger. Driving or partnering with Doli?
             Choose Partner. Store links will be available here when published.
           </p>
