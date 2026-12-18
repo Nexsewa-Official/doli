@@ -15,9 +15,9 @@ export default function BrandMark({ compact = false }: BrandMarkProps) {
       <img
         alt=""
         className={`block object-contain ${
-          compact ? "h-[45px] w-[97px]" : "h-[55px] w-[118px]"
+          compact ? "h-[45px] w-[97px]" : "h-[40px] w-[90px]"
         }`}
-        height={compact ? 45 : 55}
+        height={compact ? 40 : 55}
         src={brand.logoImageUrl || logo}
         width={compact ? 97 : 118}
       />
