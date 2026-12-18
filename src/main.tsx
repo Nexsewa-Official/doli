@@ -4,7 +4,7 @@ import App from "./App";
 import { brand } from "./config/brand";
 import "./global.css";
 
-document.title = `${brand.name} — ${brand.tagline}`;
+document.title = `${brand.name}`;
 document
   .querySelector<HTMLMetaElement>('meta[name="description"]')
   ?.setAttribute("content", brand.metaDescription);
