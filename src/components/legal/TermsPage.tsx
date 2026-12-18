@@ -6,7 +6,6 @@ export default function TermsPage() {
     <LegalDocumentLayout
       title="Terms of Service"
       file="./terms.txt"
-      publicPath="public/terms.txt"
       otherPath={routes.privacy}
       otherLabel="Privacy Policy"
     />

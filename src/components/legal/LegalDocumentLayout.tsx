@@ -83,7 +83,6 @@ function renderDocumentText(raw: string): ReactNode[] {
 interface LegalDocumentLayoutProps {
   title: string;
   file: string;
-  publicPath: string;
   otherPath: string;
   otherLabel: string;
 }
@@ -91,7 +90,6 @@ interface LegalDocumentLayoutProps {
 export default function LegalDocumentLayout({
   title,
   file,
-  publicPath,
   otherPath,
   otherLabel,
 }: LegalDocumentLayoutProps) {

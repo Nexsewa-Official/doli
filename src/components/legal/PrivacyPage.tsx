@@ -6,7 +6,6 @@ export default function PrivacyPage() {
     <LegalDocumentLayout
       title="Privacy Policy"
       file="./privacy-policy.txt"
-      publicPath="public/privacy-policy.txt"
       otherPath={routes.terms}
       otherLabel="Terms of Service"
     />
