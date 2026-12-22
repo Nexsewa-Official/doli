@@ -54,6 +54,18 @@ export default function Footer() {
           <Link className="hover:text-brand-primary" to={routes.terms}>
             Terms
           </Link>
+          <a
+            className="hover:text-brand-primary"
+            href="/giveaway_privacy_policy.html"
+          >
+            Giveaway Privacy
+          </a>
+          <a
+            className="hover:text-brand-primary"
+            href="/face_dection_privacy_policy.html"
+          >
+            Face Data Privacy
+          </a>
         </span>
       </Container>
     </footer>
